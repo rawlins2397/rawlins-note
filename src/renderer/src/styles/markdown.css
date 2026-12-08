@@ -1,0 +1,161 @@
+/* Markdown 预览样式 */
+.rn-markdown {
+  color: var(--rn-text);
+  font-size: 14.5px;
+  line-height: 1.8;
+  word-break: break-word;
+}
+
+.rn-markdown > *:first-child {
+  margin-top: 0;
+}
+
+.rn-markdown > *:last-child {
+  margin-bottom: 0;
+}
+
+.rn-markdown h1,
+.rn-markdown h2,
+.rn-markdown h3,
+.rn-markdown h4,
+.rn-markdown h5,
+.rn-markdown h6 {
+  margin: 1.5em 0 0.6em;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+}
+
+.rn-markdown h1 {
+  font-size: 1.6em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--rn-line);
+}
+
+.rn-markdown h2 {
+  font-size: 1.32em;
+}
+
+.rn-markdown h3 {
+  font-size: 1.16em;
+}
+
+.rn-markdown h4,
+.rn-markdown h5,
+.rn-markdown h6 {
+  font-size: 1.02em;
+  color: var(--rn-text-2);
+}
+
+.rn-markdown p {
+  margin: 0.7em 0;
+}
+
+.rn-markdown a {
+  color: var(--rn-accent);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rn-accent-line);
+}
+
+.rn-markdown a:hover {
+  border-bottom-color: var(--rn-accent);
+}
+
+.rn-markdown strong {
+  font-weight: 650;
+}
+
+.rn-markdown ul,
+.rn-markdown ol {
+  margin: 0.6em 0;
+  padding-left: 1.35em;
+}
+
+.rn-markdown li {
+  margin: 0.28em 0;
+}
+
+.rn-markdown li::marker {
+  color: var(--rn-accent);
+}
+
+.rn-markdown blockquote {
+  margin: 0.9em 0;
+  padding: 0.5em 1em;
+  border-left: 3px solid var(--rn-accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--rn-panel-soft);
+  color: var(--rn-text-2);
+}
+
+.rn-markdown blockquote p {
+  margin: 0.2em 0;
+}
+
+.rn-markdown hr {
+  margin: 1.6em 0;
+  border: none;
+  border-top: 1px dashed var(--rn-line);
+}
+
+.rn-markdown code {
+  font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace;
+  font-size: 0.9em;
+  padding: 0.15em 0.42em;
+  border-radius: 6px;
+  background: var(--rn-panel-soft);
+  color: var(--rn-accent-2);
+  border: 1px solid var(--rn-line-soft);
+}
+
+.rn-markdown pre {
+  margin: 1em 0;
+  padding: 14px 16px;
+  border-radius: var(--rn-radius-md);
+  background: var(--rn-panel-soft);
+  border: 1px solid var(--rn-line);
+  overflow-x: auto;
+  line-height: 1.65;
+}
+
+.rn-markdown pre code {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--rn-text);
+  font-size: 0.88em;
+}
+
+.rn-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 0.94em;
+}
+
+.rn-markdown th,
+.rn-markdown td {
+  border: 1px solid var(--rn-line);
+  padding: 7px 10px;
+  text-align: left;
+}
+
+.rn-markdown th {
+  background: var(--rn-panel-soft);
+  font-weight: 600;
+}
+
+.rn-markdown img {
+  max-width: 100%;
+  border-radius: var(--rn-radius-md);
+}
+
+.rn-markdown input[type='checkbox'] {
+  margin-right: 0.4em;
+  accent-color: var(--rn-accent);
+}
+
+.rn-markdown .rn-md-empty {
+  color: var(--rn-text-3);
+  font-size: 13px;
+}

@@ -1,0 +1,40 @@
+{
+  "name": "rawlins-note",
+  "version": "1.0.0",
+  "description": "Rawlins 便签 — 轻巧优雅的桌面便签",
+  "main": "./out/main/index.js",
+  "author": {
+    "name": "Rawlins",
+    "email": "hello@rawlins.app"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "preview": "electron-vite preview",
+    "build": "electron-vite build",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json",
+    "typecheck:web": "vue-tsc --noEmit -p tsconfig.web.json",
+    "dist:win": "npm run typecheck && electron-vite build && electron-builder --win --config electron-builder.yml",
+    "dist:dir": "electron-vite build && electron-builder --dir --config electron-builder.yml",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "devDependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^24.0.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "dayjs": "^1.11.13",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "element-plus": "^2.14.9",
+    "markdown-it": "^15.0.3",
+    "pinia": "^4.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vue": "^3.5.47",
+    "vue-tsc": "^3.4.1"
+  }
+}

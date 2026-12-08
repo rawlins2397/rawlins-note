@@ -1,0 +1,32 @@
+# ---------- 依赖 ----------
+node_modules/
+
+# ---------- 构建 / 打包产物 ----------
+out/
+dist/
+release/
+release-*/
+build/Release/
+*.exe
+*.blockmap
+*.7z
+*.nsis.*
+builder-debug.yml
+
+# ---------- TypeScript 增量缓存 ----------
+*.tsbuildinfo
+
+# ---------- 编辑器 / 系统 ----------
+.idea/
+.vscode/
+*.suo
+*.sw?
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------- 日志 / 临时 ----------
+*.log
+npm-debug.log*
+*.tmp
+*.local

@@ -1,0 +1,45 @@
+appId: com.rawlins.note
+productName: Rawlins 便签
+copyright: Copyright © 2026 Rawlins
+
+directories:
+  buildResources: build
+  output: release
+
+# 应用文件：只打包构建产物 out/ 与清单
+files:
+  - out/**/*
+  - package.json
+
+# 托盘与窗口图标随应用发布到 resources 目录
+extraResources:
+  - from: resources
+    to: .
+
+asar: true
+compression: normal
+
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: true
+  # 允许用户自定义安装目录；安装器会再提供一个页面选择「便签数据存储位置」
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Rawlins 便签
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
+  include: build/installer.nsh
+  artifactName: Rawlins-Note-${version}-setup.${ext}
+  deleteAppDataOnUninstall: false
+
+publish: null
