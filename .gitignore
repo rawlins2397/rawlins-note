@@ -30,3 +30,6 @@ Desktop.ini
 npm-debug.log*
 *.tmp
 *.local
+
+# ---------- 误建的 Windows 环境变量目录 ----------
+%SystemDrive%/
